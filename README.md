@@ -1,5 +1,7 @@
 # KidZone, web app
 
+**My graduation project (PFE) for a Bachelor's degree in Business Information Systems, 2023.**
+
 KidZone helps parents find a student babysitter, and helps students find work. This is the web app; the server is in [KidZone, API](https://github.com/Habibamezguich/API-project). The interface is in French.
 
 ![KidZone home page](docs/home.png)
@@ -29,6 +31,6 @@ npm start
 
 Open `http://localhost:4200/home`. Signing up, offers and messages need the [API](https://github.com/Habibamezguich/API-project) running on port 8000.
 
-## Status
+## About this project
 
-Student project from 2023, no longer developed. It runs locally and is not a live service: the testimonials and team on its pages are sample content.
+KidZone was built for my degree, as a complete product: the idea, the two user journeys, the web app and its [API](https://github.com/Habibamezguich/API-project). It runs locally and is not a live service. The testimonials and team on its pages are sample content.
