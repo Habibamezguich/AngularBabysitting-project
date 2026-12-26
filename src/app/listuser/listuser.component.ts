@@ -9,10 +9,10 @@ import { Router } from '@angular/router';
 export class ListuserComponent implements OnInit {
   constructor(private route:Router){}
   users = [
-    { firstName: 'chaima', lastName: 'ayari',role: 'babysitter' },
-    { firstName: 'maroua', lastName: 'mezguich', role: 'parent'},
-    { firstName: 'habiba', lastName: 'mezguich', role: 'babysitter'},
-    { firstName: 'hamida', lastName: 'dhaouadi', role: 'parent'}
+    { firstName: 'Student', lastName: 'One',role: 'babysitter' },
+    { firstName: 'Parent', lastName: 'One', role: 'parent'},
+    { firstName: 'Student', lastName: 'Two', role: 'babysitter'},
+    { firstName: 'Parent', lastName: 'Two', role: 'parent'}
   ];
   ngOnInit(): void{
   }

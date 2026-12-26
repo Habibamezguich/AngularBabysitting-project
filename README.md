@@ -1,27 +1,34 @@
-# Babysittingfront
+# KidZone, web app
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 15.2.4.
+KidZone helps parents find a student babysitter, and helps students find work. This is the web app; the server is in [KidZone, API](https://github.com/Habibamezguich/API-project). The interface is in French.
 
-## Development server
+![KidZone home page](docs/home.png)
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## What it does
 
-## Code scaffolding
+**Parents** create an account, post a job offer, edit it, look through candidates by city and write to them.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+**Students** create a profile with their experience and documents, read the job offers and answer by message.
 
-## Build
+Both sides have their own sign-in, account settings, FAQ and pages that open only after signing in.
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+| How students are checked | Student sign-up |
+|---|---|
+| ![The verification steps for students](docs/process.png) | ![The student sign-up form](docs/signup.png) |
 
-## Running unit tests
+## Built with
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Angular 15, TypeScript, RxJS and Bootstrap 5.
 
-## Running end-to-end tests
+## Run it
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+```bash
+npm install
+npm start
+```
 
-## Further help
+Open `http://localhost:4200/home`. Signing up, offers and messages need the [API](https://github.com/Habibamezguich/API-project) running on port 8000.
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+## Status
+
+Student project from 2023, no longer developed. It runs locally and is not a live service: the testimonials and team on its pages are sample content.
